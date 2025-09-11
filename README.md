@@ -4,7 +4,7 @@
 
 **➡️ Aplicação ao vivo:** **[www.meuvoto.giize.com](https://www.meuvoto.giize.com/)**
 
-*(Recomendação: Adicione aqui um GIF ou um screenshot da tela principal da aplicação)*
+<img width="1350" height="675" alt="image" src="https://github.com/user-attachments/assets/1f815293-f9a6-4cab-98f4-751757760b3d" />
 
 ## 🎯 O Problema e a Solução
 
