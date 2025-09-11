@@ -10,10 +10,15 @@
 
 **Login|senha user:** userteste@teste.com  |  user00
 
-<img width="1350" height="675" alt="image" src="https://github.com/user-attachments/assets/1f815293-f9a6-4cab-98f4-751757760b3d" />
+<img width="1351" height="648" alt="Captura de tela 2025-09-11 122641" src="https://github.com/user-attachments/assets/315ce3b2-48bd-4c4c-8ba5-7b8c0c1fd69f" />
+<img width="1356" height="644" alt="Captura de tela 2025-09-11 115543" src="https://github.com/user-attachments/assets/6946f887-46d5-4edc-9016-fe64935be671" />
+<img width="1364" height="647" alt="Captura de tela 2025-09-11 115953" src="https://github.com/user-attachments/assets/87fcded5-230d-4618-add8-31b45d082d71" />
+![IMG_1433](https://github.com/user-attachments/assets/6fd8696b-176c-47fd-b11f-3ddda295f406)
+![IMG_1432](https://github.com/user-attachments/assets/5c6a8e71-fdfe-4db0-8b35-b6d8c4677bbc)
+<img width="1343" height="637" alt="Captura de tela 2025-09-11 122727" src="https://github.com/user-attachments/assets/cb20db6e-50c9-4d3b-9359-af32f5919c76" />
 
-## 🎯 O Problema e a Solução
 
+## 🎯 O Problema e a Solução!
 Este projeto nasceu como uma iniciativa voluntária para digitalizar o processo de eleições da comunidade acadêmica da minha faculdade. O método tradicional, baseado em papel e contagem manual, era lento, propenso a erros, pouco transparente e dificultava a participação.
 
 O **Monopólio** foi criado para substituir esse sistema obsoleto por uma plataforma:
