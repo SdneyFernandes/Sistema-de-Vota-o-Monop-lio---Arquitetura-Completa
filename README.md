@@ -108,7 +108,7 @@ Este projeto é dividido em múltiplos repositórios, cada um representando um m
 
 | Repositório | Descrição |
 | :--- | :--- |
-| 💻 **[voting-system-frontend](https://www.google.com/search?q=%23)** | Aplicação Next.js/TypeScript que serve como interface para os usuários. |
+| 💻 **[voting-system-frontend](https://github.com/SdneyFernandes/voting-frontend.git)** | Aplicação Next.js/TypeScript que serve como interface para os usuários. |
 | 🚪 **[voting-system-api-gateway](https://www.google.com/search?q=%23)** | Gateway central em Spring Cloud, responsável por roteamento e segurança. |
 | 👤 **[voting-system-user-service](https://www.google.com/search?q=%23)** | Microsserviço em Java/Spring para gerenciamento de usuários. |
 | 🗳️ **[voting-system-vote-service](https://www.google.com/search?q=%23)** | Microsserviço em Java/Spring para gerenciamento de votações e votos. |
