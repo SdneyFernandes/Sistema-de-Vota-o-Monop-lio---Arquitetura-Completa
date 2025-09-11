@@ -6,9 +6,9 @@
 
 **Usuario teste, liberado apenas em dias sem decorencia de sessão:**
 
-**Login|senha admin:** adminteste@teste.com  |  admin
+**Login|senha admin:** adminteste@teste.com  |  admin0
 
-**Login|senha user:** userteste@teste.com  |  user
+**Login|senha user:** userteste@teste.com  |  user00
 
 <img width="1350" height="675" alt="image" src="https://github.com/user-attachments/assets/1f815293-f9a6-4cab-98f4-751757760b3d" />
 
