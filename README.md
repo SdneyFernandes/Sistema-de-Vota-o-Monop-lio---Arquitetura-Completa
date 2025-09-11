@@ -3,6 +3,9 @@
 **Monopólio** é uma plataforma de votação, construída sobre uma arquitetura de microsserviços, projetada para modernizar e resolver os desafios de processos eleitorais manuais.
 
 **➡️ Aplicação ao vivo:** **[www.meuvoto.giize.com](https://www.meuvoto.giize.com/)**
+**Usuario teste, liberado apenas em dias sem decorencia de sessão:**
+**Login|senha admin:** adminteste@teste.com  |  admin
+**Login|senha user:** userteste@teste.com  |  user
 
 <img width="1350" height="675" alt="image" src="https://github.com/user-attachments/assets/1f815293-f9a6-4cab-98f4-751757760b3d" />
 
